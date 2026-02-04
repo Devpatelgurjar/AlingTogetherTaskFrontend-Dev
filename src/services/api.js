@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Use environment variable or fallback to localhost for development
-const baseURL = "https://alingtogethertaskbackend.onrender.com/";
+const baseURL = "https://alingtogethertaskbackend.onrender.com/api";
 
 const api = axios.create({
     baseURL: baseURL,
